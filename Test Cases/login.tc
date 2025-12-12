@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>Register</name>
+   <name>login</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>cb092895-a588-41b1-9302-ca2dfeda2189</testCaseGuid>
+   <testCaseGuid>74e848e9-12ca-461e-bff5-a80c24495fee</testCaseGuid>
 </TestCaseEntity>

@@ -11,16 +11,6 @@
    </GlobalVariableEntity>
    <GlobalVariableEntity>
       <description></description>
-      <initValue>'jkt'</initValue>
-      <name>username</name>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'RsonSmW7UgLUKm9'</initValue>
-      <name>passwordAlert</name>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
       <initValue>'Allyson@gmail.com'</initValue>
       <name>email</name>
    </GlobalVariableEntity>
