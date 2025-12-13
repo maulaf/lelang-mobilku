@@ -37,7 +37,7 @@ class NewTestListener {
 	def sampleBeforeTestCase() {
 		
 		// ---------------- CONFIG ----------------
-		String url = "https://auction.lelangmobilku.co.id"
+		String url = GlobalVariable.URL
 		String username = "jkt"
 		String password = "RsonSmW7UgLUKm9"
 		int popupDelay = 3

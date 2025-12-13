@@ -7,14 +7,14 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//span[@id='recaptcha-anchor']</value>
+         <value></value>
       </entry>
       <entry>
          <key>BASIC</key>
          <value>//input[@id = 'recaptcha-token']</value>
       </entry>
    </selectorCollection>
-   <selectorMethod>XPATH</selectorMethod>
+   <selectorMethod>BASIC</selectorMethod>
    <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
    <webElementProperties>
@@ -23,7 +23,7 @@
       <name>id</name>
       <type>Main</type>
       <value>recaptcha-token</value>
-      <webElementGuid>4346a0ec-5e41-443a-97ab-ff7f131ca8cd</webElementGuid>
+      <webElementGuid>73ab11e7-0e03-4420-8657-33eb311b50c7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,6 +31,6 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>fd4afe41-5c4c-4979-8741-331ea0da760b</webElementGuid>
+      <webElementGuid>1f056765-559f-4cf8-bc5e-ff3347792753</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

@@ -22,9 +22,9 @@ CustomKeywords.'utilize.inputField'('Email', GlobalVariable.email)
 
 CustomKeywords.'utilize.inputField'('Password', GlobalVariable.password)
 
-//CustomKeywords.'utilize.tickCaptcha'()
+CustomKeywords.'utilize.tickCaptcha'()
 
-CustomKeywords.'utilize.tickCheckBox'('remember_me')
+CustomKeywords.'utilize.tickCheckBox'('Saya menyetujui')
 
 CustomKeywords.'utilize.clickButton'('Masuk')
 

@@ -84,8 +84,8 @@ public class utilize {
 	}
 
 	@Keyword
-	def tickCheckBox(id) {
-		WebUI.check(findTestObject('Object Repository/checkbox', [('id') : id]))
+	def tickCheckBox(text) {
+		WebUI.check(findTestObject('Object Repository/checkbox', [('text') : text]))
 	}
 
 	@Keyword
